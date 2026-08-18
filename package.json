@@ -1,0 +1,23 @@
+{
+  "name": "banana-pro-thumbnail-generator",
+  "version": "1.0.0",
+  "description": "AI-Powered Thumbnail Generator SaaS powered by Nano Banana",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.112.3",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.3.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.3",
+    "multer": "^2.0.2",
+    "pg": "^8.23.0",
+    "sharp": "^0.33.5",
+    "sqlite3": "^6.0.1"
+  }
+}

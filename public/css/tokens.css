@@ -1,0 +1,83 @@
+/* Banana Pro — Sky Blue & Studio White Design System Tokens */
+:root {
+  /* Primary Studio White & Ice Blue Palette */
+  --bg-black: #f8fafc;
+  --bg-primary: #ffffff;
+  --bg-surface-1: #ffffff;
+  --bg-surface-2: #f1f5f9;
+  --bg-surface-3: #e2e8f0;
+  --bg-surface-hover: #e0f2fe;
+
+  /* Sky Blue Brand Surfaces */
+  --bg-sky-light: #f0f9ff;
+  --bg-sky-subtle: #e0f2fe;
+  --bg-sky-gradient: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 50%, #ffffff 100%);
+  --bg-dashboard-gradient: radial-gradient(circle at 80% 10%, #e0f2fe 0%, #f8fafc 70%);
+
+  /* Glass Surfaces (Light Frost) */
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --glass-border: #e2e8f0;
+  --glass-border-focus: rgba(14, 165, 233, 0.5);
+
+  /* Typography Colors */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-disabled: #94a3b8;
+
+  /* Accent & Sky Blue Brand Colors */
+  --accent-sky: #0ea5e9;
+  --accent-sky-dark: #0284c7;
+  --accent-sky-light: #38bdf8;
+  --accent-sky-glow: rgba(14, 165, 233, 0.25);
+
+  --accent-banana: #0ea5e9; /* Sky Blue Primary Action */
+  --accent-banana-hover: #0284c7;
+  --accent-banana-glow: rgba(14, 165, 233, 0.3);
+  --accent-gold: #f59e0b;
+
+  --accent-success: #10b981;
+  --accent-error: #ef4444;
+  --accent-info: #0ea5e9;
+
+  /* Typography Hierarchy */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* Border Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Elevation & Shadows (Crisp Studio Light) */
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 10px 25px -5px rgba(14, 165, 233, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 20px 40px -10px rgba(14, 165, 233, 0.12), 0 12px 16px -8px rgba(15, 23, 42, 0.06);
+  --shadow-glow: 0 0 24px var(--accent-sky-glow);
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 250ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-spring: 400ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Layout */
+  --sidebar-width: 260px;
+  --header-height: 72px;
+  --max-content-width: 1320px;
+}
